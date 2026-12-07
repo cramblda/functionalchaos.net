@@ -12,4 +12,4 @@ disqus:
 # Instagram feed (footer). token_url is the token.js script from the Instant Tokens dashboard. The userSecret in it
 # is public by design: it ends up in every page's HTML. Remove token_url to turn the feed off.
 instagram:
-    token_url: https://ig.instant-tokens.com/users/d444bf57-75d1-467a-9c2e-87e558b0e8a3/instagram/29540278508954056/token.js?userSecret=xgiyg5ggs1cnrv17rn4m9f
+    token_url: https://ig.instant-tokens.com/users/d444bf57-75d1-467a-9c2e-87e558b0e8a3/instagram/29540278508954054/token.js?userSecret=IH5lbrBzMpO9_0oB-QXRpDO9zMpQ_C_V
